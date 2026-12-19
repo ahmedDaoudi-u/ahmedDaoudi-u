@@ -33,7 +33,7 @@
 
 ## 👋 About me
 
-I'm a **Full-Stack Developer based in Tangier, Morocco**, with **2+ years of hands-on experience** building dependable software for financial services and enterprise operations.
+I'm a **Full-Stack Developer based in Casablanca, Morocco**, with **3 years of hands-on experience** building dependable software for financial services and enterprise operations.
 
 I work across the stack, from Java services and cloud infrastructure to React interfaces and ERP customizations. I enjoy turning complex business requirements into software that is clear, scalable, and useful.
 
@@ -140,7 +140,7 @@ I work across the stack, from Java services and cloud infrastructure to React in
 - 💬 Fluent in **English** and **French**
 - 🇩🇪 Currently learning **German**
 - 🤝 Open to collaborating on **FinTech, enterprise software, cloud, and applied AI** projects
-- 📍 Building from **Tangier, Morocco**
+- 📍 Building from **Casablanca, Morocco**
 
 ## 🤝 Let's connect
 
